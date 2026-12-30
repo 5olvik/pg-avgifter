@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "unit": "ore/kWh",
+  "rates": [
+    {
+      "year": 2027,
+      "electricityTax": 7.32,
+      "enova": 1,
+      "vatPercent": 25
+    }
+  ]
+}
