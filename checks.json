@@ -1,16 +1,16 @@
 {
-  "month": "2026-12",
+  "month": "2027-01",
   "enova": 1,
   "years": [
-    {
-      "year": 2026,
-      "electricityTax": 7.13,
-      "vatPercent": 25
-    },
     {
       "year": 2027,
       "electricityTax": 7.32,
       "vatPercent": 25
+    },
+    {
+      "year": 2028,
+      "electricityTax": null,
+      "vatPercent": null
     }
   ]
 }
